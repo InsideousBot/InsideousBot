@@ -15,7 +15,7 @@ another field's problem.
 - **Markets and startups** – prediction-market arbitrage; deal-sourcing pipelines for
   two venture funds; 40+ founder conversations that became Bridge, an agentic CRM.
   Point72 Cubist Hackathon, 2nd place.
-- **Campus** – Penn Labs backend and product; Penn Blockchain dev lead, 5+ hackathon wins.
+- **Campus** – Penn Labs backend and product.
 
 ## Featured
 
