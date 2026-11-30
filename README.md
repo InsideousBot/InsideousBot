@@ -11,7 +11,7 @@ another field's problem.
   (Boston University, OpenFHE); a lab-scale BB84 quantum key distribution prototype
   (UT Dallas and Penn); a post-quantum TLS-style protocol. CyberPatriot, 2nd in Texas.
 - **Infrastructure** – founder of Lucern, ML-driven fault diagnosis and recovery for
-  GPU data centers over Redfish, IPMI and SNMP; query-performance tooling at Snowflake.
+  GPU data centers over Redfish, IPMI and SNMP.
 - **Markets and startups** – prediction-market arbitrage; deal-sourcing pipelines for
   two venture funds; 40+ founder conversations that became Bridge, an agentic CRM.
   Point72 Cubist Hackathon, 2nd place.
