@@ -1,4 +1,4 @@
-# Smaran Manchala
+# Rao Manchala
 
 Computer Engineering at Penn. I work across the whole stack, from a chip's layout to
 the business it ends up in, and I like the parts where one field's tools solve
