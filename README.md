@@ -19,18 +19,18 @@ another field's problem.
 
 ## Featured
 
-- **[ecc-mem-ctrl](https://github.com/InsideousBot/ecc-mem-ctrl)** – radiation-aware
+- **[secded-memory-controller](https://github.com/InsideousBot/secded-memory-controller)** – radiation-aware
   SECDED memory controller. Formally verified, 29 M simulation checks, signed off on
   sky130 at 50 MHz and 0.074 mm², built for iCE40, ready for Tiny Tapeout. Paper included.
-- **[ArbIt](https://github.com/InsideousBot/ArbIt)** – arbitrage detection and execution
+- **[prediction-market-arbitrage](https://github.com/InsideousBot/prediction-market-arbitrage)** – arbitrage detection and execution
   for prediction markets.
-- **[CKKS-Encrypted-NeuralNetwork](https://github.com/InsideousBot/CKKS-Encrypted-NeuralNetwork)** –
+- **[ckks-encrypted-neural-network](https://github.com/InsideousBot/ckks-encrypted-neural-network)** –
   MNIST network trained on homomorphically encrypted data with OpenFHE; BU RISE 2024 poster.
-- **[QSRTLS](https://github.com/InsideousBot/QSRTLS)** – post-quantum TLS-style secure
+- **[post-quantum-tls](https://github.com/InsideousBot/post-quantum-tls)** – post-quantum TLS-style secure
   channel with a custom key exchange.
-- **[Bitcoin-Deal-Sourcing](https://github.com/InsideousBot/Bitcoin-Deal-Sourcing)** –
+- **[bitcoin-deal-sourcing](https://github.com/InsideousBot/bitcoin-deal-sourcing)** –
   X/Twitter pipeline that surfaces early-stage Bitcoin startups with NLP signal detection.
-- **[Bluestein-Research-Automation](https://github.com/InsideousBot/Bluestein-Research-Automation)** –
+- **[venture-research-pipeline](https://github.com/InsideousBot/venture-research-pipeline)** –
   startup and founder research pipeline that feeds structured intelligence into Airtable.
 
 ## Contact
