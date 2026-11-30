@@ -1,21 +1,16 @@
-# Rao Manchala
+# Hi, I'm Rao Manchala
 
-Computer Engineering at Penn. I work across the whole stack, from a chip's layout to
-the business it ends up in, and I like the parts where one field's tools solve
-another field's problem.
+I'm a Computer Engineering student at the University of Pennsylvania. I like building things and exploring the connections between hardware, software, and business.
 
-- **Silicon and systems** – a formally verified ECC memory controller taken through
-  sky130 signoff and an FPGA build; electrical team lead at Penn Electric Racing;
-  electronics for Penn Aerial Robotics.
-- **Security and cryptography** – neural networks on homomorphically encrypted data
-  (Boston University, OpenFHE); a lab-scale BB84 quantum key distribution prototype
-  (UT Dallas and Penn); a post-quantum TLS-style protocol. CyberPatriot, 2nd in Texas.
-- **Infrastructure** – founder of Lucern, ML-driven fault diagnosis and recovery for
-  GPU data centers over Redfish, IPMI and SNMP.
-- **Markets and startups** – prediction-market arbitrage; deal-sourcing pipelines for
-  two venture funds; 40+ founder conversations that became Bridge, an agentic CRM.
-  Point72 Cubist Hackathon, 2nd place.
-- **Campus** – Penn Labs backend and product.
+- **Hardware and computer architecture** — ASIC design, digital systems, and hardware-software integration. My CubeSat project explores fault-tolerant memory through an ECC controller, formal verification, and an open-source chip-design flow.
+
+- **Security and cryptography** — privacy-preserving computation and secure communication. I've researched homomorphic encryption at Boston University and worked on an optical quantum key distribution prototype at UT Dallas.
+
+- **Infrastructure and software** — systems that make computing more reliable. I'm building Lucern, a platform for monitoring data-center hardware, diagnosing faults, and coordinating recovery.
+
+- **Startups and product development** — turning ideas into useful products. I'm building Bridge, an AI-powered relationship CRM, and have worked on investment-research automation and backend development and product management at Penn Labs.
+
+[Website](https://smaranmanchala.me) · [Email](mailto:manchala@engineering.upenn.edu)
 
 ## Featured
 
@@ -32,7 +27,3 @@ another field's problem.
   X/Twitter pipeline that surfaces early-stage Bitcoin startups with NLP signal detection.
 - **[venture-research-pipeline](https://github.com/InsideousBot/venture-research-pipeline)** –
   startup and founder research pipeline that feeds structured intelligence into Airtable.
-
-## Contact
-
-- manchala@seas.upenn.edu
