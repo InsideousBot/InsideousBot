@@ -11,6 +11,8 @@ the automation around them.
   sky130 at 50 MHz and 0.074 mm², built for iCE40, ready for Tiny Tapeout. Paper included.
 - **[ArbIt](https://github.com/InsideousBot/ArbIt)** – arbitrage detection and execution
   for prediction markets.
+- **[CKKS-Encrypted-NeuralNetwork](https://github.com/InsideousBot/CKKS-Encrypted-NeuralNetwork)** –
+  MNIST network trained on homomorphically encrypted data with OpenFHE; BU RISE 2024 poster.
 - **[QSRTLS](https://github.com/InsideousBot/QSRTLS)** – post-quantum TLS-style secure
   channel with a custom key exchange.
 - **[Bitcoin-Deal-Sourcing](https://github.com/InsideousBot/Bitcoin-Deal-Sourcing)** –
